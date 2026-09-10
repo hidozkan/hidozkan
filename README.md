@@ -1,6 +1,6 @@
 # Merhaba, ben Hidayet Özkan 👋
 
-Yazılım geliştirme alanında kendimi geliştiren, öğrendiklerini gerçek projelere dönüştürmeyi seven bir Bilgisayar Mühendisliği öğrencisiyim. Temel odağım **Java ve nesne yönelimli programlama** olmakla birlikte; mobil uygulama, backend servisleri, yapay zekâ entegrasyonları ve oyun geliştirme alanlarında da projeler üretiyorum.
+Yazılım geliştirme alanında kendimi geliştiren, öğrendiklerini gerçek projelere dönüştürmeyi seven bir Bilgisayar Programcılığı öğrencisiyim. Temel odağım **Java ve nesne yönelimli programlama** olmakla birlikte; mobil uygulama, backend servisleri, yapay zekâ entegrasyonları ve oyun geliştirme alanlarında da projeler üretiyorum.
 
 Kod yazmanın yanında proje analizi, dokümantasyon, Git iş akışı ve güvenli yapılandırma konularına önem veriyorum. Yeni teknolojileri öğrenebileceğim ve gerçek ürün geliştirme süreçlerine katkı sağlayabileceğim bir **yazılım geliştirme stajı** arıyorum.
 
@@ -61,7 +61,9 @@ Kod yazmanın yanında proje analizi, dokümantasyon, Git iş akışı ve güven
 
 ## 🎯 Kariyer hedefim
 
-Kısa vadede yazılım geliştirme stajında ekip çalışması, kod inceleme ve gerçek proje süreçleri konusunda deneyim kazanmak istiyorum. Uzun vadede mobil ve backend teknolojilerine hâkim, sürdürülebilir ve kullanıcı odaklı uygulamalar geliştiren bir yazılım geliştirici olmayı hedefliyorum.
+F2F Bilişim'de tamamladığım stajla profesyonel çalışma ortamını gözlemleme ve yazılım sektörünü daha yakından tanıma fırsatı buldum. Şimdi bilgi ve becerilerimi gerçek projelerde daha ileriye taşıyabileceğim, ekip çalışmasına aktif olarak katılabileceğim ve sorumluluk üstlenerek değer üretebileceğim bir **uzun dönem yazılım geliştirme stajı** arıyorum.
+
+Mobil uygulama ve backend geliştirme alanlarında derinleşirken farklı teknolojilere uyum sağlayabilen, sürdürülebilir ve kullanıcı odaklı çözümler geliştiren bir yazılım geliştirici olmayı hedefliyorum. Öğrenme isteğimi, proje geliştirme disiplinimi ve problem çözme becerimi kurumsal bir ekip içinde somut katkıya dönüştürmek istiyorum.
 
 ## 📫 İletişim
 
