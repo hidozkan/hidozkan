@@ -1,6 +1,6 @@
 # Merhaba, ben Hidayet Özkan 👋
 
-Yazılım geliştirme alanında kendimi geliştiren, öğrendiklerini gerçek projelere dönüştürmeyi seven bir Bilgisayar Programcılığı öğrencisiyim. Temel odağım **Java ve nesne yönelimli programlama** olmakla birlikte; mobil uygulama, backend servisleri, yapay zekâ entegrasyonları ve oyun geliştirme alanlarında da projeler üretiyorum.
+Yazılım geliştirme alanında kendimi geliştiren, öğrendiklerini gerçek projelere dönüştürmeyi seven bir Bilgisayar Mühendisliği öğrencisiyim. Temel odağım **Java ve nesne yönelimli programlama** olmakla birlikte; mobil uygulama, backend servisleri, yapay zekâ entegrasyonları ve oyun geliştirme alanlarında da projeler üretiyorum.
 
 Kod yazmanın yanında proje analizi, dokümantasyon, Git iş akışı ve güvenli yapılandırma konularına önem veriyorum. Yeni teknolojileri öğrenebileceğim ve gerçek ürün geliştirme süreçlerine katkı sağlayabileceğim bir **yazılım geliştirme stajı** arıyorum.
 
